@@ -22,4 +22,8 @@ public class Bomber extends myAbstractBattleship {
     public int getAnnualMaintenanceCost() {
         return BASE_MAINTENANCE_COST + getWeaponsMaintenanceCost() * (DISCOUNT_DENOMINATOR - numberOfTechnicians) / DISCOUNT_DENOMINATOR;
     }
+	@Override
+    public String toString() {
+        return super.toString() + "\n\tNumberOfTechnicians=" + numberOfTechnicians;
+    }
 }
