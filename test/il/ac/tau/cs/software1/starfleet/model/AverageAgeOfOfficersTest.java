@@ -52,7 +52,7 @@ class AverageAgeOfOfficersTest {
     // TODO (Question 10): replace this test with a test of your own, which fails because of
     // the bug. Give it a name that says what it checks. You may add more than one test.
     @Test
-    void q10_myTest() {
+    void q10_AverageAgeISNotAnInteger(){
         List<Spaceship> fleet = new ArrayList<>();
         fleet.add(shipWithCrew("USS Arava",
                 new Officer("Dana", 30, 5, OfficerRank.Lieutenant),
